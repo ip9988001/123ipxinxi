@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-01T22:55:03.967124Z",
+ "generated_at": "2026-12-03T04:02:34.454340Z",
  "sets": {
   "dc4.b64": {
-   "entries": 46357,
-   "bytes_b64": 309048
+   "entries": 46500,
+   "bytes_b64": 310000
   },
   "dc6.b64": {
-   "entries": 8618,
-   "bytes_b64": 103416
+   "entries": 8625,
+   "bytes_b64": 103500
   },
   "vpn4.b64": {
-   "entries": 11323,
-   "bytes_b64": 75488
+   "entries": 11301,
+   "bytes_b64": 75340
   },
   "vpn6.b64": {
-   "entries": 730,
-   "bytes_b64": 8760
+   "entries": 728,
+   "bytes_b64": 8736
   },
   "risk_ips.b64": {
-   "entries": 178905,
-   "bytes_b64": 1192700
+   "entries": 183514,
+   "bytes_b64": 1223428
   },
   "risk_nets.b64": {
-   "entries": 4626,
-   "bytes_b64": 30840
+   "entries": 4632,
+   "bytes_b64": 30880
   }
  }
 }
