@@ -1,7 +1,7 @@
 {
  "shards": 256,
- "asn_total": 91957,
- "asn_with_segments": 91957,
+ "asn_total": 91959,
+ "asn_with_segments": 91959,
  "asn_no_meta": 0,
  "seg4": 459655,
  "seg6": 288390,
