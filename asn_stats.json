@@ -1,0 +1,12 @@
+{
+ "shards": 256,
+ "asn_total": 91968,
+ "asn_with_segments": 91968,
+ "asn_no_meta": 0,
+ "seg4": 459655,
+ "seg6": 288390,
+ "peeringdb_net": 36192,
+ "nro_lines": 779031,
+ "asn_not_in_nro": 11540,
+ "shard_files": 256
+}
