@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:12:01.389130Z",
+ "generated_at": "2026-12-20T10:16:19.323210Z",
  "sets": {
   "dc4.b64": {
    "entries": 46639,
@@ -18,12 +18,12 @@
    "bytes_b64": 9024
   },
   "risk_ips.b64": {
-   "entries": 150874,
-   "bytes_b64": 1005828
+   "entries": 154125,
+   "bytes_b64": 1027500
   },
   "risk_nets.b64": {
-   "entries": 4621,
-   "bytes_b64": 30808
+   "entries": 4620,
+   "bytes_b64": 30800
   }
  }
 }
